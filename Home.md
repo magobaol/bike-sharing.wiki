@@ -54,7 +54,7 @@ doctrine:
             alias: AppBooking
 ```    
 
-_BikeBooking.orm.yml
+_BikeBooking.orm.yml_
 
 ```    
 BikeSharing\Booking\Entity\BikeBooking:
