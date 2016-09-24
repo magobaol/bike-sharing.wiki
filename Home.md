@@ -53,7 +53,19 @@ doctrine:
             prefix: BikeSharing\Booking\Entity
             alias: AppBooking
 ```    
-    
+
+_BikeBooking.orm.yml
+
+```    
+BikeSharing\Booking\Entity\BikeBooking:
+type: entity
+table: bike_booking
+id:
+    id:
+        type: string
+        generator: { strategy: NONE }
+```
+
 #SimpleBus
 
 _Composer_
